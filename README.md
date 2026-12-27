@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Wondershare Filmora 2026 logo" width="96"></p>
 <h1 align="center">Wondershare Filmora 2026</h1>
 <p align="center">AI-assisted video editor for Windows with timeline editing, captions, color grading and multi-source recording</p>
+<p align="center"><b>Wondershare Filmora 2026 16 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ Editing and export work offline once installed and activated. The internet is ne
 Partly. Version 16 imports and exports XML timelines for exchange with compatible editors, records multiple sources in one pass and queues several outputs with Batch Export. It does not aim at the multi-user film pipeline that points to DaVinci Resolve or Premiere.
 
 </details>
+
+<details>
+<summary>Where can I download Wondershare Filmora 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Wondershare Filmora 2026 16 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: filmora 2026 free download, filmora 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
