@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_filmora-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Wondershare Filmora 2026 is the sixteenth release of the company's consumer video editor for Windows. The workflow stays the same as it has been for years: drag clips onto a timeline, cut, layer, add titles and effects, then export. Version 16 spends its changes on the parts of editing that eat time. AI Media Analysis reads video and image assets for people, scenes, locations, actions and key information, writes tags and descriptions, attaches edit-suggestion timestamps and files the results into Smart Media Bin so the right clip surfaces without scrubbing through folders. Camera Tracking follows a person, pet, product or custom area and builds the follow move instead of hand-keyframing it. Multi-Source Recording captures screen, camera, microphone and system audio in one session and keeps supported sources separately editable. Color Mask limits a grade to a shape, Pen path or AI mask, and 360° Video Reframing turns supported spherical footage into a standard frame after the fact.
@@ -25,7 +25,7 @@ Editing controls cover keyframes with Keyframe Motion Blur, speed ramping curves
 ![Filmora speech-to-text captioning applied to spoken footage in the editor](screenshots/filmora-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_filmora-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -137,7 +137,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_filmora-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
