@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Wondershare Filmora 2026 logo" width="96"></p>
 <h1 align="center">Wondershare Filmora 2026</h1>
 <p align="center">AI-assisted video editor for Windows with timeline editing, captions, color grading and multi-source recording</p>
-<p align="center"><b>Wondershare Filmora 2026 16 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Wondershare Filmora 2026 16 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-16-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,15 +20,16 @@ Editing controls cover keyframes with Keyframe Motion Blur, speed ramping curves
 
 ## Screenshots
 
-![Filmora 16 timeline editor with layered video and audio clips on the tracks](screenshots/filmora_timeline_editing.jpg)
+![Filmora 16 timeline editor with layered video and audio clips on the tracks](screenshots/filmora-2026-2.jpg)
 
-![Filmora speech-to-text captioning applied to spoken footage in the editor](screenshots/filmora_speech_to_text.jpg)
+![Filmora speech-to-text captioning applied to spoken footage in the editor](screenshots/filmora-2026-1.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Timeline editing:** Trim, arrange and layer clips on a track-based timeline with keyframe interpolation, Keyframe Motion Blur, speed ramping curves, compound clips, multi-camera sync and customisable keyboard shortcuts.
 - **AI Media Analysis and Smart Media Bin:** New in 16. Footage and images are analysed for people, scenes, locations, actions and key information; Filmora writes tags and descriptions, adds edit-suggestion timestamps and sorts the useful files into Smart Media Bin.
@@ -38,7 +41,14 @@ Editing controls cover keyframes with Keyframe Motion Blur, speed ramping curves
 - **Screen and game recording:** Screen, webcam and audio recording sit in the same app, and game recording on Windows reaches 120 fps on supported hardware.
 - **Interchange and batch export:** XML timeline import and export for moving projects between compatible editors, Batch Export for queueing several versions, and import or export of MP4, MOV, WebM, MKV, WMV, AVI and other formats.
 
-## How it works
+## What's new in 16
+
+- **Timeline editing**
+- **AI Media Analysis and Smart Media Bin**
+- **Camera Tracking**
+- **Multi-Source Recording**
+
+## How to install
 
 1. Press the download button on this page and save the Filmora installer for Windows from the landing page, then run it and follow the setup wizard.
 2. Start a new project, import footage with Media -> Import or drop files onto the media panel. 8K sources are supported in the 2026 release.
@@ -129,6 +139,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: filmora 2026 · filmora 2026 free download · filmora 2026 full version · filmora 2026 offline installer · filmora 2026 windows 11 · filmora 2026 windows 10 · filmora 2026 setup · filmora 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
